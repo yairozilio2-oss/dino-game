@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx.cmd --version)",
+      "Bash(where npx.cmd)",
+      "Bash(npx expo --version)",
+      "Bash(ls \"C:\\\\Users\\\\yairo\\\\OneDrive\\\\Desktop\\\\dino_game\\\\node_modules\\\\.bin\\\\expo\"*)",
+      "Bash(node -e \"console.log\\(require.resolve\\(''@expo/cli/build/src/start/index.js''\\)\\)\")",
+      "Bash(node -e \"console.log\\(require.resolve\\(''expo/cli.js'', {paths:[''C:/Users/yairo/OneDrive/Desktop/dino_game'']}\\)\\)\")",
+      "Bash(npx expo install expo-web-browser)",
+      "Bash(npm install expo-web-browser)",
+      "Bash(node --version)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8081)",
+      "Bash(taskkill //F //IM node.exe)"
+    ]
+  }
+}

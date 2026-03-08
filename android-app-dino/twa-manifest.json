@@ -1,0 +1,39 @@
+{
+    "packageId": "app.web.dinogamerunner.twa",
+    "host": "dino-game-runner.web.app",
+    "name": "Dino Game",
+    "launcherName": "Dino Game",
+    "display": "standalone",
+    "themeColor": "#00ff88",
+    "navigationColor": "#0d0d12",
+    "navigationColorDark": "#0d0d12",
+    "navigationDividerColor": "#000000",
+    "navigationDividerColorDark": "#000000",
+    "backgroundColor": "#0d0d12",
+    "enableNotifications": false,
+    "startUrl": "/",
+    "iconUrl": "https://dating-app-69980.web.app/logo.png",
+    "maskableIconUrl": "https://dating-app-69980.web.app/logo.png",
+    "splashScreenFadeOutDuration": 300,
+    "signingKey": {
+        "path": "./android.keystore",
+        "alias": "android"
+    },
+    "appVersionName": "1.0.0",
+    "appVersionCode": 1,
+    "shortcuts": [],
+    "generatorApp": "bubblewrap-cli",
+    "webManifestUrl": "https://dating-app-69980.web.app/manifest.json",
+    "fallbackType": "customtabs",
+    "features": {},
+    "alphaDependencies": {
+        "enabled": false
+    },
+    "enableSiteSettingsShortcut": true,
+    "isRtl": false,
+    "orientation": "any",
+    "fingerprints": [],
+    "additionalTrustedOrigins": [],
+    "retainedBundles": [],
+    "appComponentFactory": "androidx.core.app.CoreComponentFactory"
+}

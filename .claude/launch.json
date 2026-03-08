@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "expo-web",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [".claude/start-expo.js", "start", "--web"],
+      "port": 8081
+    },
+    {
+      "name": "expo-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [".claude/start-expo.js", "start"],
+      "port": 8081
+    }
+  ]
+}

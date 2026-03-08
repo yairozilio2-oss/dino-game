@@ -1,0 +1,25 @@
+Starting Dino Setup... 
+Fri 03/06/2026 
+12:15 PM
+"[1/4] Preparing Hosting..." 
+Using Site Name: dino-game-5148 
+Logged in as yairozilio2@gmail.com
+
+[32m[1m+  hosting:sites:[22m[39m Site [1mdino-game-5148[22m has been created in project [1mdating-app-69980[22m.
+[32m[1m+  hosting:sites:[22m[39m Site URL: https://dino-game-5148.web.app
+
+To deploy to this site, follow the guide at https://firebase.google.com/docs/hosting/multisites.
+Site Create Exit Code: 0 
+
+[1m[31mError:[39m[22m Hosting site or target [1mdino-game-5148[22m not detected in firebase.json
+Deploy Exit Code: 1 
+"[2/4] Syncing Keystore..." 
+        1 file(s) copied.
+"[3/4] Generating Android Code..." 
+[35m,-----.        ,--.  ,--.  ,--.[39m
+[35m|  |) /_,--.,--|  |-.|  |-.|  |,---.,--.   ,--,--.--.,--,--.,---.[39m
+[35m|  .-.  |  ||  | .-. | .-. |  | .-. |  |.'.|  |  .--' ,-.  | .-. |[39m
+[35m|  '--' '  ''  | `-' | `-' |  \   --|   .'.   |  |  \ '-'  | '-' '[39m
+[35m`------' `----' `---' `---'`--'`----'--'   '--`--'   `--`--|  |-'[39m
+[35m                                                           `--'    [39m
+? versionName for the new App version: [39D[39C^C
